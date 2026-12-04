@@ -1,0 +1,35 @@
+{
+  "_README": "Single place for Singapore contact details. Anything still in [square brackets] is a PLACEHOLDER awaiting the client and is hidden from structured data (JSON-LD). After editing, commit: the GitHub Action rebuilds the site automatically.",
+  "site_name": "Almo Nature Singapore",
+  "base_url": "https://www.almonature.sg",
+  "noindex": true,
+  "_noindex_note": "Keep true while on the github.io test link. Set to false when www.almonature.sg goes live.",
+  "language": "en-SG",
+  "whatsapp_number": "[65XXXXXXXX]",
+  "_whatsapp_note": "Digits only, country code first, no + or spaces, e.g. 6591234567",
+  "whatsapp_display": "[+65 XXXX XXXX]",
+  "whatsapp_message": "Hi Almo Nature Singapore, I'd like to know more about",
+  "email": "[sg-email@almonature.sg]",
+  "phone_display": "[+65 XXXX XXXX]",
+  "company_name": "[Singapore distributor company name]",
+  "uen": "[UEN]",
+  "address": {
+    "street": "[Street address]",
+    "postal_code": "[Postal code]",
+    "city": "Singapore",
+    "country": "SG"
+  },
+  "opening_hours": "[Mon–Fri, 9am–6pm]",
+  "social": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "stockists": [],
+  "online_retailers": [],
+  "_stockists_example": [
+    {"name": "Example Pet Store", "area": "Tiong Bahru", "address": "1 Example Road, #01-01, Singapore 000000", "phone": "+65 6000 0000", "url": "https://example.com", "ranges": "Cat & dog wet food, HFC"}
+  ],
+  "_online_retailers_example": [
+    {"name": "Example Online Pet Shop", "url": "https://example.com/almo-nature"}
+  ]
+}
