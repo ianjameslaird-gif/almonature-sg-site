@@ -394,7 +394,7 @@ def notfound():
     URLS.remove('404.html')
     # 404 can be served at any depth: set a <base> so relative links resolve to the site root.
     fn = os.path.join(OUT, '404.html'); d = open(fn, encoding='utf-8').read()
-    d = d.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>document.write(\'<base href="\'+(location.hostname.slice(-10)===\'github.io\'?\'/\'+location.pathname.split(\'/\')[1]+\'/\':\'/\')+\'">\')</script>', 1)
+    d = d.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>(function(){var h=location.hostname,b=document.createElement("base");b.href=/\\.github\\.io$/.test(h)?"/"+location.pathname.split("/")[1]+"/":"/";document.head.appendChild(b)})()</script>', 1)
     d = d.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">')
     open(fn, 'w', encoding='utf-8').write(d)
 
